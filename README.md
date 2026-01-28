@@ -11,7 +11,7 @@ A classic Arkanoid (brick-breaker) game implementation in Java, developed as par
 * **Smooth Animations:** 60 FPS loop using the `biuoop` GUI library.
 
 ## 🛠️ Tech Stack
-* **Language:** Java (JDK 11+)
+* **Language:** Java (JDK 17+)
 * **Build Tool:** Apache Ant
 * **GUI Library:** biuoop (Bar-Ilan University OOP Library)
 * **Concepts:** Inheritance, Polymorphism, Interfaces, Listeners, Game Loop.
@@ -20,7 +20,7 @@ A classic Arkanoid (brick-breaker) game implementation in Java, developed as par
 
 ### Option 1: Quick Play (Recommended)
 You don't need to compile the code! Just download the latest version and run it.
-1.  Ensure you have [Java](https://www.java.com/en/download/) installed.
+1.  Ensure you have [Java 17 or higher](https://www.java.com/en/download/) installed.
 2.  Download the `arkanoid.jar` file from the **[Releases](../../releases)** section.
 3.  Run the following command in your terminal (or double-click the file):
     ```bash
@@ -42,7 +42,7 @@ If you want to modify the code or build it yourself:
     ```
 
 ## 👨‍💻 Author
-* **Tohar Yahakov Cohen**
+**Tohar Yahakov Cohen**
 
 ---
 *Developed at Bar-Ilan University, 2024.*
