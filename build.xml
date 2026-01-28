@@ -1,0 +1,31 @@
+<project default="compile">
+    <!--  Define a property, which is like a variable for the build file,  -->
+    <!--   with the classpath for all compilation & execution targets.  -->
+    <property name="classpath" value="bin:biuoop-1.4.jar" />
+    <!--  Compile all java files under `src`, and export .class files into `bin`  -->
+    <target name="compile">
+        <mkdir dir="bin"/>
+        <javac classpath="${classpath}" 
+               srcdir="src" 
+               destdir="bin" 
+               includeantruntime="false"
+               source="17" 
+               target="17"/>
+    </target>
+    <target name="clean">
+        <delete dir="bin" />
+        <delete dir="dist"/>
+    </target>
+    <target name="run" depends="compile">
+        <java classname="Arkanoid" classpath="${classpath}" fork="true" />
+    </target>
+    <target name="jar" depends="compile">
+        <mkdir dir="dist" />
+        <jar destfile="dist/arkanoid.jar" basedir="bin">
+            <manifest>
+                <attribute name="Main-Class" value="Arkanoid" />
+            </manifest>
+            <zipfileset src="biuoop-1.4.jar" includes="**/*.class" />
+        </jar>
+    </target>
+</project>
