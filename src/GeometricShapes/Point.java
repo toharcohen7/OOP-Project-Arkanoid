@@ -1,0 +1,61 @@
+// 211466743 Tohar Yahakov Cohen.
+
+package GeometricShapes;
+/**
+ * Represents a point in 2-dimensional space.
+ */
+public class Point {
+
+    private double x;
+    private double y;
+
+    /**
+     * Constructs a point with the given x and y coordinates.
+     *
+     * @param x The x-coordinate of the point.
+     * @param y The y-coordinate of the point.
+     */
+    public Point(double x, double y) {
+        this.x = x;
+        this.y = y;
+    }
+
+    /**
+     * Calculates the distance between this point and another point.
+     *
+     * @param other The other point to calculate the distance to.
+     * @return The distance between this point and the other point.
+     */
+    public double distance(Point other) {
+        return Math.sqrt(Math.pow(this.x - other.x, 2) + Math.pow(this.y - other.y, 2));
+    }
+
+    /**
+     * Checks if this point is equal to another point.
+     *
+     * @param other The other point to compare with.
+     * @return true if the points are equal, false otherwise.
+     */
+    public boolean equals(Point other) {
+        return this.x == other.x && this.y == other.y;
+    }
+
+    /**
+     * Gets the x-coordinate of this point.
+     *
+     * @return The x-coordinate of this point.
+     */
+    public double getX() {
+        return this.x;
+    }
+
+    /**
+     * Gets the y-coordinate of this point.
+     *
+     * @return The y-coordinate of this point.
+     */
+    public double getY() {
+        return this.y;
+    }
+
+}
